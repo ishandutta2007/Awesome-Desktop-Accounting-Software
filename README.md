@@ -62,60 +62,60 @@ The global accounting software market is valued at approximately **$22.5 billion
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Popular open-source business management suite installable locally on Windows, Linux, and macOS providing invoicing, double-entry ledger, and financial reporting.
 
-- **[ERPNext (Frappe Accounting)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Accounting)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Complete open-source ERP and accounting suite deployable locally on a workstation or server with full general ledger, GST/VAT tax engines, inventory, and payroll.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first personal finance and envelope budgeting desktop/web app built for speed, privacy, and end-to-end encrypted sync.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted personal finance manager and double-entry bookkeeper with rule-based transaction automation, budgets, and detailed financial reports.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Open-source invoicing, expense tracking, quotes, and time-billing platform deployable locally alongside desktop accounting tools.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Open-source online and self-hosted accounting software for small businesses and freelancers featuring invoicing, expense tracking, and an app marketplace.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Easy-to-install open-source ERP and accounting package with native Windows/Linux desktop installers (`DoliWamp`/`DoliDeb`) for small businesses and freelancers.
 
-- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Double-entry bookkeeping computer language that processes plain-text files to generate detailed financial reports and SQL-like queries.
 
-- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Cross-platform, user-friendly plain-text double-entry accounting suite featuring a fast CLI, interactive terminal UI (`hledger-ui`), and local desktop web interface (`hledger-web`).
 
-- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
   Flagship cross-platform open-source double-entry accounting software for Windows, macOS, and Linux supporting small-business invoicing, AP/AR, scheduled transactions, QIF/OFX import, and SQL/XML backends.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Open-source financial accounting and inventory software built as a modern self-hosted alternative to QuickBooks and Xero.
 
-- **[Fava](https://github.com/beancount/fava)** [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
+- **[Fava](https://github.com/beancount/fava)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
   Polished web interface and local GUI built specifically to visualize and interact with Beancount plain-text accounting ledgers.
 
-- **[Money Manager EX (MMEX)](https://github.com/moneymanagerex/moneymanagerex)** [![GitHub stars](https://img.shields.io/github/stars/moneymanagerex/moneymanagerex?style=social&color=white)](https://github.com/moneymanagerex/moneymanagerex/stargazers)  
+- **[Money Manager EX (MMEX)](https://github.com/moneymanagerex/moneymanagerex)** [![GitHub_Stars](https://img.shields.io/github/stars/moneymanagerex/moneymanagerex?style=social&color=white)](https://github.com/moneymanagerex/moneymanagerex/stargazers)  
   Free, open-source, cross-platform personal and small-business desktop finance software backed by an encrypted SQLite database with portable USB support and cash-flow forecasting.
 
-- **[KMyMoney](https://github.com/KDE/kmymoney)** [![GitHub stars](https://img.shields.io/github/stars/KDE/kmymoney?style=social&color=white)](https://github.com/KDE/kmymoney/stargazers)  
+- **[KMyMoney](https://github.com/KDE/kmymoney)** [![GitHub_Stars](https://img.shields.io/github/stars/KDE/kmymoney?style=social&color=white)](https://github.com/KDE/kmymoney/stargazers)  
   Full-featured open-source cross-platform personal and small-business finance manager built on KDE Frameworks utilizing strict double-entry accounting principles, budgets, and OFX/HBCI banking.
 
-- **[Eqonomize!](https://github.com/eqonomize/eqonomize)** [![GitHub stars](https://img.shields.io/github/stars/eqonomize/eqonomize?style=social&color=white)](https://github.com/eqonomize/eqonomize/stargazers)  
+- **[Eqonomize!](https://github.com/eqonomize/eqonomize)** [![GitHub_Stars](https://img.shields.io/github/stars/eqonomize/eqonomize?style=social&color=white)](https://github.com/eqonomize/eqonomize/stargazers)  
   Cross-platform open-source desktop bookkeeping application focused on efficiency, clear ledger views, and straightforward expense/income tracking.
 
-- **[Grisbi](https://github.com/grisbi/grisbi)** [![GitHub stars](https://img.shields.io/github/stars/grisbi/grisbi?style=social&color=white)](https://github.com/grisbi/grisbi/stargazers)  
+- **[Grisbi](https://github.com/grisbi/grisbi)** [![GitHub_Stars](https://img.shields.io/github/stars/grisbi/grisbi?style=social&color=white)](https://github.com/grisbi/grisbi/stargazers)  
   Mature, lightweight open-source desktop accounting application written in C/GTK supporting multiple accounts, currencies, scheduled transactions, and clear financial reporting.
 
-- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
   Open-source double-entry accounting and ERP system built on PostgreSQL with strict audit controls and multi-currency support.
 
-- **[Skrooge](https://github.com/KDE/skrooge)** [![GitHub stars](https://img.shields.io/github/stars/KDE/skrooge?style=social&color=white)](https://github.com/KDE/skrooge/stargazers)  
+- **[Skrooge](https://github.com/KDE/skrooge)** [![GitHub_Stars](https://img.shields.io/github/stars/KDE/skrooge?style=social&color=white)](https://github.com/KDE/skrooge/stargazers)  
   Powerful open-source desktop financial manager for Linux, Windows, and macOS built on SQLite with infinite undo/redo, multi-currency support, and customizable analytical dashboards.
 
 ---
@@ -136,3 +136,12 @@ If you found this curated list helpful, please consider:
 - 📢 **Sharing** it with your finance, accounting, or developer community
 
 ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Desktop-Accounting-Software&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Desktop-Accounting-Software_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Desktop-Accounting-Software_growth.svg">
+  </picture>
+</a>
