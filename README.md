@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit QuickBooks Desktop Enterprise](https://intuit.com)**  
-
-  Industry-standard Windows desktop accounting software offering deep inventory tracking, job costing, batch invoicing, multi-user local network access, and extensive industry-specific reporting.
-
-
-
-- **[Sage 50 Accounting (formerly Sage 50cloud / Peachtree)](https://sage.com)**  
-
-  Hybrid desktop-and-cloud accounting solution combining local desktop speed and audit-trail security with Microsoft 365 cloud backup, bank feeds, and inventory management.
-
-
-
-- **[AccountEdge Pro](https://accountedge.com)**  
-
-  Full-featured desktop accounting and business management software tailored for macOS and Windows with integrated time billing, payroll, point-of-sale, and inventory tracking.
-
-
-
-- **[Manager.io (Desktop & Cloud Edition)](https://manager.io)**  
-
-  Cross-platform accounting software available as a free local desktop application (Windows, macOS, Linux) and hosted cloud service with full double-entry bookkeeping, tax codes, and multi-currency support.
-
-
-
-- **[Xero](https://xero.com)**  
-
-  Cloud-native small-business accounting platform widely adopted as a modern alternative to legacy desktop software, featuring automated bank feeds, online invoicing, and real-time collaboration.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Cloud accounting and invoicing platform built for freelancers, service agencies, and small businesses with time tracking, expense capture, and automated client retainers.
-
-
-
-- **[Zoho Books](https://zoho.com)**  
-
-  Comprehensive cloud accounting suite offering end-to-end GST/VAT compliance, automated workflows, inventory management, and tight integration across the Zoho business ecosystem.
-
-
-
-- **[Wave Accounting](https://waveapps.com)**  
-
-  Cloud-based bookkeeping, invoicing, and receipt-scanning platform designed specifically for sole proprietors, freelancers, and micro-businesses.
-
-
-
-- **[Express Accounts (NCH Software)](https://nchsoftware.com)**  
-
-  Lightweight Windows and macOS desktop bookkeeping software for small businesses needing fast local invoicing, purchase orders, check printing, and basic financial reports.
-
-
-
-- **[Moneydance](https://infinitekind.com)**  
-
-  Cross-platform desktop personal and small-business finance application featuring local encrypted data files, online banking sync, investment tracking, and double-entry registers.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Intuit QuickBooks Desktop Enterprise](https://intuit.com)** | Industry-standard Windows desktop accounting software offering deep inventory tracking, job costing, batch invoicing, multi-user local network access, and extensive industry-specific reporting. | **$2,210/year** (Silver tier, billed annually) | **30-day free trial** with full functionality using your own company data (no credit card required upfront). |
+| **[Sage 50 Accounting (formerly Sage 50cloud / Peachtree)](https://sage.com)** | Hybrid desktop-and-cloud accounting solution combining local desktop speed and audit-trail security with Microsoft 365 cloud backup, bank feeds, and inventory management. | **$132.17/month** (Pro Accounting, 1 user; ~$702–$725+/year) | **No direct free trial**; includes a **30-day money-back guarantee** from the initial purchase date. |
+| **[AccountEdge Pro](https://accountedge.com)** | Full-featured desktop accounting and business management software tailored for macOS and Windows with integrated time billing, payroll, point-of-sale, and inventory tracking. | **$20/month** (single-user local desktop plan) | **30-day free trial** with full feature access (no credit card required). |
+| **[Manager.io (Desktop & Cloud Edition)](https://manager.io)** | Cross-platform accounting software available as a free local desktop application (Windows, macOS, Linux) and hosted cloud service with full double-entry bookkeeping, tax codes, and multi-currency support. | **$59/month** (Cloud Edition, unlimited users & businesses) | **Free forever (Desktop Edition)**: no time limits, no usage limits, and full features for single-user local use. |
+| **[Xero](https://xero.com)** | Cloud-native small-business accounting platform widely adopted as a modern alternative to legacy desktop software, featuring automated bank feeds, online invoicing, and real-time collaboration. | **$20–$25/month** (Early/Starter plan, varies by region) | **30-day free trial** with full feature access (no credit card required). |
+| **[FreshBooks](https://freshbooks.com)** | Cloud accounting and invoicing platform built for freelancers, service agencies, and small businesses with time tracking, expense capture, and automated client retainers. | **$23/month** (Lite plan, up to 5 billable clients) | **30-day free trial** with full feature access (no credit card required upfront). |
+| **[Zoho Books](https://zoho.com)** | Comprehensive cloud accounting suite offering end-to-end GST/VAT compliance, automated workflows, inventory management, and tight integration across the Zoho business ecosystem. | **$15/month** (Standard plan, billed annually; $20/month monthly) | **Free forever**: up to **$50,000** annual revenue (US/Global) or **₹25 Lakhs** (India), **1,000 invoices/year**, and **1 user + 1 accountant**; no automatic bank feeds. |
+| **[Wave Accounting](https://waveapps.com)** | Cloud-based bookkeeping, invoicing, and receipt-scanning platform designed specifically for sole proprietors, freelancers, and micro-businesses. | **$19/month** (Pro plan, or $190/year) | **Free forever (Starter plan)**: unlimited invoices, estimates, and double-entry bookkeeping; excludes automatic bank feeds, OCR receipt capture, and multi-user collaborators. |
+| **[Express Accounts (NCH Software)](https://nchsoftware.com)** | Lightweight Windows and macOS desktop bookkeeping software for small businesses needing fast local invoicing, purchase orders, check printing, and basic financial reports. | **$14–$16/month** (billed quarterly) or **$195–$295** one-time (Plus) | **Free forever**: restricted to businesses with **fewer than 5 employees** and **1 web user**; no time expiration. |
+| **[Moneydance](https://infinitekind.com)** | Cross-platform desktop personal and small-business finance application featuring local encrypted data files, online banking sync, investment tracking, and double-entry registers. | **$65 one-time** (Desktop License) or **$9/month** (with Moneydance+ sync) | **Free trial (no time limit)**: capped at **100 manually entered transactions**; unlimited imported/downloaded transactions. |
 
 
 
